@@ -1,9 +1,11 @@
 # Wheelie Timer!
 
-an esp-32 embedded project that displays how long you wheelie. a little hard to track progress when you wheelie, so here is a prototype for a solution to that
+an esp-32 embedded project that displays how long you wheelie. a little hard to track progress when you wheelie, so here is a prototype for a solution to that.
+
+display is not yet fully functional, assembly issue :(
 
 - hardware: latest KiCad design
-(will write more about how it works when I have time)
+(will write more about how it works when I have time! currently busy with finals)
 
  <p align="center">
     <img src="./images/front_render.jpeg" alt="front render of the board" width="250">
