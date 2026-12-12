@@ -8,7 +8,7 @@ an esp-32 embedded project that displays how long you wheelie. a little hard to 
  <p align="center">
     <img src="./images/front_render.jpeg" alt="front render of the board" width="250">
     <img src="./images/back_render.jpeg" alt="back render of the board" width="250">
-    <img src="./images/board_physical.jpeg" alt="board assembly, battery diode had wrong polarity" width="250" style="transform: rotate(90deg);">
+    <img src="./images/board_physical.jpeg" alt="board assembly, battery diode had wrong polarity" width="250">
   </p>
 
 ![alt text](./images/WheelieTimer.svg "Schematic diagram")
@@ -17,5 +17,6 @@ an esp-32 embedded project that displays how long you wheelie. a little hard to 
 (will add files once i get the time to, not quite finished yet)
 
 - enclosure: enclosure STL files
+
 ![alt text](./images/bike.jpeg "full enclosure mounted on bike")
 ![alt text](./images/Enclosure_Fusion.jpeg "enclosure (fusion)")
