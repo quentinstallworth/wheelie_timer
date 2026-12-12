@@ -16,6 +16,8 @@ an esp-32 embedded project that displays how long you wheelie. a little hard to 
 - firmware: firmware files
 (will add files once i get the time to, not quite finished yet)
 
+![alt text](./images/wheelie_detection.gif "wheelie dection")
+
 - enclosure: enclosure STL files
 
 ![alt text](./images/bike.jpeg "full enclosure mounted on bike")
