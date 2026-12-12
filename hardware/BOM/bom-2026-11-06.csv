@@ -1,0 +1,29 @@
+Reference,Qty,Value,Footprint,Datasheet,Description
+U3,1,SI1308EDL-T1-GE3,the323:MOSFET_8EDL-T1-GE3_VIS,https://www.vishay.com/docs/63399/si1308edl.pdf,https://www.digikey.com/en/products/detail/vishay-siliconix/SI1308EDL-T1-GE3/4876435
+U2,1,MCP1642BT-ADJI/MS,the323:SOP_MCP1642BT-ADJI&slash_MS_MCH-M,https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/20005253A.pdf,https://www.digikey.com/en/products/detail/microchip-technology/MCP1642BT-ADJI-MS/5137707
+U1,1,ESP32-C3-WROOM-02U-N4,the323:ESP32-C3-WROOM-02U_EXP,https://documentation.espressif.com/esp32-c3-wroom-02_datasheet_en.pdf,https://www.digikey.com/en/products/detail/espressif-systems/ESP32-C3-WROOM-02U-N4/15222540
+TP4,1,BP,TestPoint:TestPoint_Bridge_Pitch3.81mm_Drill1.3mm,~,test point
+TP3,1,GND,TestPoint:TestPoint_Bridge_Pitch3.81mm_Drill1.3mm,~,test point
+TP2,1,VCC,TestPoint:TestPoint_Bridge_Pitch3.81mm_Drill1.3mm,~,test point
+TP1,1,VBUS_TP,TestPoint:TestPoint_Bridge_Pitch3.81mm_Drill1.3mm,~,test point
+SW3,1,PB_ESP_Boot,the323:SW4_1825910-B_TEC,https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=8-1773450-9_SECTION_C_TACTILE_SWITCHES&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt=1825910-6,https://www.digikey.com/en/products/detail/te-connectivity-alcoswitch-switches/1825910-6/1632536
+SW2,1,PB_ESP_Enable,the323:SW4_1825910-B_TEC,https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=8-1773450-9_SECTION_C_TACTILE_SWITCHES&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt=1825910-6,https://www.digikey.com/en/products/detail/te-connectivity-alcoswitch-switches/1825910-6/1632536
+SW1,1,SW_EN,the323:SW_SLW-864587-2A-RA-N-D,https://www.digikey.com/en/products/detail/same-sky-formerly-cui-devices/SLW-864587-2A-RA-N-D/24399384,https://www.sameskydevices.com/product/resource/slw-864587-2a-ra-n-d.pdf
+"R10,R11",2,0,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,~,Resistor
+R9,1,100k,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,~,Resistor
+R8,1,150k,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,~,Resistor
+R7,1,22k,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,~,Resistor
+R2,1,2.2,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,~,Resistor
+"R1,R3,R4,R5,R6",5,10k,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,~,Resistor
+L2,1,47u,the323:L_Wurth_WE-LQS-4018,https://www.we-online.com/catalog/datasheet/744040200016.pdf?ki,https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/74404042470/4865657
+L1,1,4.7u,the323:L_Wurth_WE-TPC-4818,https://www.we-online.com/components/products/datasheet/744042004.pdf,https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/744042004/1638425
+J3,1,10118192-0001LF,the323:CONN_10118192-0001LF_AMP,https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/inputoutput/io_usb_micro.pdf,https://www.digikey.com/en/products/detail/amphenol-cs-fci/10118192-0001LF/2785387?s=N4IgTCBcDaIIwAY5wBxwJxgLQN3AMgGIgC6AvkA
+J2,1,430450600,the323:CONN_SD-43045-001_06_MOL,https://www.molex.com/en-us/products/part-detail-pdf/430450600?display=pdf,https://www.digikey.com/en/products/detail/molex/0430450600/252528?s=N4IgTCBcDaICwGYAMcCsSBsSkgLoF8g
+J1,1,SFV24R-1STE1HLF,the323:AMPHENOL_SFV24R-1STE1HLF,https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/flex/flexconnectors_050mm_sfvr.pdf,https://www.digikey.com/en/products/detail/amphenol-cs-fci/SFV24R-1STE1HLF/2626741
+D4,1,PPDiode,the323:SOT-323_2P2X1P35X1P3_STM,https://www.st.com/resource/en/datasheet/bat30.pdf,https://www.st.com/content/ccc/resource/technical/document/datasheet/b5/44/50/dc/a4/84/48/70/CD00126118.pdf/files/CD00126118.pdf/jcr:content/translations/en.CD00126118.pdf
+"D1,D2,D3",3,MBR0530,Diode_SMD:D_SOD-123,https://www.smc-diodes.com/propdf/MBR0530%20N0717%20REV.A.pdf,https://www.digikey.com/en/products/detail/smc-diode-solutions/MBR0530/16692306
+Cin1,1,4.7u,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,,Capacitor
+C13,1,0.1u,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,,Capacitor
+C12,1,10u,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,,Capacitor
+"C1,C2,C3,C4,C5,C6,C7,C8,C9,C10",10,1u,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,,Capacitor
+BT1,1,2468,the323:BAT_2468,https://www.sameskydevices.com/product/resource/slw-864587-2a-ra-n-d.pdf,https://www.digikey.com/en/products/detail/same-sky-formerly-cui-devices/SLW-864587-2A-RA-N-D/24399384
