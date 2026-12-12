@@ -23,6 +23,6 @@ an esp-32 embedded project that displays how long you wheelie. a little hard to 
 ![alt text](./images/Enclosure_Fusion.jpeg "enclosure (fusion)")
  <p align="center">
     <img src="./images/bike.jpeg" alt="full enclosure mounted on my bike" width="500">
-    <img src="./images/top_case.gif" alt="top case magnetic latch (i'm proud of this one)" width="350">
+    <img src="./images/top_case.gif" alt="top case magnetic latch (i'm proud of this one)" width="325">
   </p>
 
