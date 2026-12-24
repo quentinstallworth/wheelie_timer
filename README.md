@@ -1,4 +1,4 @@
-# Wheelie Timer!
+# Wheelie Timer
 
 an esp-32 embedded project that displays how long you wheelie. a little hard to track progress when you wheelie, so here is a prototype for a solution to that.
 
