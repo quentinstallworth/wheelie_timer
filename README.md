@@ -2,8 +2,6 @@
 
 an esp-32 embedded project that displays how long you wheelie. a little hard to track progress when you wheelie, so here is a prototype for a solution to that.
 
-display is not yet fully functional, assembly issue :(
-
 - hardware: latest KiCad design
 (will write more about how it works when I have time! currently busy with finals)
 
@@ -28,3 +26,4 @@ display is not yet fully functional, assembly issue :(
     <img src="./images/top_case.gif" alt="top case magnetic latch (i'm proud of this one)" width="325">
   </p>
 
+Note: display is not yet fully functional, assembly issue
