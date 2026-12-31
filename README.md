@@ -14,7 +14,7 @@ an esp-32 embedded project that displays how long you wheelie. a little hard to 
 ![alt text](./images/WheelieTimer.svg "Schematic diagram")
 
 - firmware: firmware files
-(will add files once i get the time to, not quite finished yet)
+right now contains debugging and terminal-output programs. a comprehensive guide on how to use it is supplied via an ai generated readme. A a brief note, I do almost all of my work on the terminal through vim and CLI apps. I advise you make scripts in ~/.bash_aliases called in ~/.bashrc to lighten the workload.
 
 ![alt text](./images/wheelie_detection.gif "wheelie dection")
 
