@@ -73,8 +73,8 @@ execution environment.
 Run timing/filter regression checks without hardware:
 
 ```sh
-g++ -std=c++11 -Wall -Wextra -Werror firmware/tests/wheelie_tracker_test.cpp -o /tmp/ese323-wheelie-test
-/tmp/ese323-wheelie-test
+g++ -std=c++11 -Wall -Wextra -Werror firmware/tests/wheelie_tracker_test.cpp -o wheelie-test
+vim wheelie-test
 ```
 
 ### Upload disconnects while starting the stub
